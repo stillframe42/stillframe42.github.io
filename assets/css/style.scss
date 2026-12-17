@@ -1,0 +1,10 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+// 한국어는 어절 단위로 줄바꿈 (단어 중간에서 끊기지 않게)
+body {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
